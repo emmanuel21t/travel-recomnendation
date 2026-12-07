@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wanderlust Travel Recommendations</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">✈️ Wanderlust</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Search beaches, temples, countries..." />
+      <button id="searchBtn">Search</button>
+      <button id="resetBtn" class="secondary-btn">Clear</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Explore Your Next Dream Destination</h1>
+      <p>
+        Welcome to Wanderlust Travel Recommendations! Discover sun-kissed beaches,
+        serene historic temples, and vibrant countries across the world to plan
+        your next unforgettable trip.
+      </p>
+      <div class="quick-filters">
+        <button onclick="filterCategory('beach')">Beaches</button>
+        <button onclick="filterCategory('temple')">Temples</button>
+        <button onclick="filterCategory('country')">Countries</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="resultsSection" class="container hidden">
+    <div class="section-header">
+      <h2 id="resultsTitle">Search Results</h2>
+      <button onclick="resetSearch()" class="secondary-btn">Show All</button>
+    </div>
+    <div id="resultsGrid" class="cards-grid"></div>
+  </section>
+
+  <main id="featuredSection" class="container">
+    <section class="category-block">
+      <h2>🏖️ Beach Recommendations</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Bora Bora Beach" />
+          <div class="card-body">
+            <h3>Bora Bora, French Polynesia</h3>
+            <p>Crystal-clear turquoise water, white sand, and peaceful lagoon views.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=80" alt="Copacabana Beach" />
+          <div class="card-body">
+            <h3>Copacabana Beach, Brazil</h3>
+            <p>Lively golden shoreline with scenic mountains and vibrant coastal energy.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="category-block">
+      <h2>🛕 Temple Recommendations</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=800&q=80" alt="Angkor Wat Temple" />
+          <div class="card-body">
+            <h3>Angkor Wat, Cambodia</h3>
+            <p>Historic temple complex famous for ancient stone architecture and sunrise views.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Fushimi Inari Shrine" />
+          <div class="card-body">
+            <h3>Fushimi Inari Shrine, Japan</h3>
+            <p>Iconic Kyoto shrine known for thousands of bright red torii gates along the trail.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="category-block">
+      <h2>🌍 Country Recommendations</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=800&q=80" alt="Japan" />
+          <div class="card-body">
+            <h3>Japan</h3>
+            <p>A blend of modern cities, serene gardens, rich traditions, and great food.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=800&q=80" alt="Italy" />
+          <div class="card-body">
+            <h3>Italy</h3>
+            <p>Famous for coastal towns, historic landmarks, art, and classic Italian cuisine.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Wanderlust Travel Recommendations</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
